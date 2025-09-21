@@ -1,0 +1,128 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d0d0d;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+        /* Custom styles from the provided image */
+        .container-section {
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        
+        .header-bg {
+    background-color: black; /* instead of #1a1a1a */
+    box-shadow: none; /* optional, removes shadow */
+}
+
+        .service-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            transition: all 0.3s ease-in-out;
+            cursor: pointer;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .project-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            transition: all 0.3s ease-in-out;
+        }
+        .project-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .testimonial-card {
+            background-color: #1a1a1a;
+            border-left: 3px solid #666;
+        }
+        .btn-showreel {
+            border: 1px solid #f0f0f0;
+            transition: all 0.3s ease-in-out;
+        }
+        .btn-showreel:hover {
+            background-color: #f0f0f0;
+            color: #0d0d0d;
+        }
+        .btn-inquiry {
+            background-color: #f0f0f0;
+            color: #0d0d0d;
+            transition: all 0.3s ease-in-out;
+        }
+        .btn-inquiry:hover {
+            background-color: #ccc;
+        }
+        .input-field {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            color: #f0f0f0;
+            transition: all 0.3s ease-in-out;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: #666;
+        }
+        footer {
+            background-color: #1a1a1a;
+        }
+        .main-background {
+            position: relative;
+        }
+        .main-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://placehold.co/1200x800/1a1a1a/2e2e2e?text=Video+Editing');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        /* --- Media Queries for Responsiveness --- */
+        /* For screens smaller than 768px (md breakpoint) */
+        @media (max-width: 767px) {
+            .container-section {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            .header-nav {
+                display: none; /* Hide desktop menu on mobile */
+            }
+            .navbar-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .main-background h1 {
+                font-size: 2.5rem; /* Smaller font size on mobile */
+            }
+            .btn-showreel {
+                padding: 0.5rem 1rem;
+                font-size: 0.875rem;
+            }
+            .service-card, .project-card, .testimonial-card {
+                margin-bottom: 1.5rem;
+            }
+            .portfolio-nav {
+                display: none; /* Hide portfolio filter buttons on mobile */
+            }
+            .contact-form {
+                width: 100%;
+            }
+            /* Hamburger Menu specific styles */
+            .mobile-menu {
+                transform: translateX(100%);
+                transition: transform 0.3s ease-in-out;
+            }
+            .mobile-menu.active {
+                transform: translateX(0);
+            }
+        }

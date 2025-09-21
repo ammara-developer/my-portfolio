@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frame Craft - Video Editor Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+       
+</head>
+<body class="bg-black text-white font-sans">
+    <!-- Navbar -->
+    <nav class="header-bg py-6 sticky top-0 z-50">
+        <div class="container-section flex justify-between items-center navbar-container">
+            <div class="text-2xl font-bold uppercase">
+             <img src="logo3 (1).png" alt="Logo" class="w-32 h-auto">
+
+            </div> 
+            
+            <!-- Desktop Navigation -->
+            <ul class="flex space-x-8 text-sm header-nav hidden md:flex">
+                <li><a href="#home" class="hover:text-gray-400">HOME</a></li>
+                <li><a href="#services" class="hover:text-gray-400">SERVICES</a></li>
+                <li><a href="#portfolio" class="hover:text-gray-400">PORTFOLIO</a></li>
+                <li><a href="#about" class="hover:text-gray-400">ABOUT</a></li>
+                <li><a href="#testimonials" class="hover:text-gray-400">TESTIMONIALS</a></li>
+                <li><a href="#contact" class="hover:text-gray-400">CONTACT</a></li>
+            </ul>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <i class="fa fa-bars text-white text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu Container (hidden by default) -->
+   <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-gray-900 z-40 mobile-menu md:hidden">
+
+        <div class="flex justify-end p-6">
+            <button id="close-menu-button">
+                <i class="fa fa-times text-white text-2xl"></i>
+            </button>
+        </div>
+        <ul class="flex flex-col space-y-6 text-lg p-8">
+            <li><a href="#home" class="hover:text-gray-400 block">HOME</a></li>
+            <li><a href="#services" class="hover:text-gray-400 block">SERVICES</a></li>
+            <li><a href="#portfolio" class="hover:text-gray-400 block">PORTFOLIO</a></li>
+            <li><a href="#about" class="hover:text-gray-400 block">ABOUT</a></li>
+            <li><a href="#testimonials" class="hover:text-gray-400 block">TESTIMONIALS</a></li>
+            <li><a href="#contact" class="hover:text-gray-400 block">CONTACT</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Section -->
+    <section id="home" class="relative py-20 md:py-40 overflow-hidden">
+  <!-- Background video -->
+  <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover filter blur-sm scale-105">
+    <source src="video2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Overlay (for better text readability) -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Content -->
+  <div class="relative container-section flex flex-col items-start space-y-8 z-10">
+    <h1 class="text-3xl md:text-5xl lg:text-6xl font-semibold max-w-2xl text-white">
+      BRING YOUR VISION TO LIFE WITH BESPOKE VIDEO EDITING
+    </h1>
+    <button class="btn-showreel px-6 py-2 uppercase text-sm font-semibold hover:text-black">
+      WATCH SHOWREEL
+    </button>
+  </div>
+</section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-32 bg-gray-950">
+        <div class="container-section">
+            <h2 class="text-xl md:text-2xl font-semibold uppercase mb-8">SERVICES</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="service-card p-6 rounded-md">
+                    <h3 class="text-lg font-semibold uppercase mb-2">CINEMATIC EDITING</h3>
+                    <p class="text-sm text-gray-400">
+                        Top-tier post-production and story-driven narrative for professional showreel.
+                    </p>
+                </div>
+                <div class="service-card p-6 rounded-md">
+                    <h3 class="text-lg font-semibold uppercase mb-2">CORPORATE & BRANDED</h3>
+                    <p class="text-sm text-gray-400">
+                        Professional cutting, pacing, and flow to create a seamless final product.
+                    </p>
+                </div>
+                <div class="service-card p-6 rounded-md">
+                    <h3 class="text-lg font-semibold uppercase mb-2">SOCIAL MEDIA BOOST</h3>
+                    <p class="text-sm text-gray-400">
+                        To craft compelling social media campaigns to increase engagement.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-32">
+        <div class="container-section">
+            <h2 class="text-xl md:text-2xl font-semibold uppercase mb-4">ABOUT</h2>
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl md:text-4xl font-semibold mb-4">CRAFTING VISUAL STORIES</h3>
+                    <p class="text-gray-400 mb-6">
+                        Top-tier post-production and story-driven narrative for professional showreel.
+                    </p>
+                </div>
+                <div class="lg:w-1/2">
+                    <img src="https://placehold.co/600x400/1a1a1a/2e2e2e?text=About+Me+Image" alt="About Me" class="w-full rounded-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 md:py-32 bg-gray-950">
+        <div class="container-section">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-xl md:text-2xl font-semibold uppercase">PORTFOLIO</h2>
+                <div class="flex space-x-4 portfolio-nav">
+                    <button class="text-gray-400 hover:text-white transition-colors duration-200">WEDDING REEL</button>
+                    <button class="text-gray-400 hover:text-white transition-colors duration-200">PODCAST LAUNCH</button>
+                    <button class="text-gray-400 hover:text-white transition-colors duration-200">MUSIC VIDEO</button>
+                    <button class="text-gray-400 hover:text-white transition-colors duration-200">DOCUMENTARY EXCERPT</button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Project cards -->
+                <div class="project-card rounded-md overflow-hidden">
+                    <img src="https://placehold.co/400x300/1a1a1a/2e2e2e?text=Project+1" alt="Project 1" class="w-full h-auto">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold">Project Title 1</h3>
+                        <p class="text-sm text-gray-400">Category</p>
+                    </div>
+                </div>
+                <div class="project-card rounded-md overflow-hidden">
+                    <img src="https://placehold.co/400x300/1a1a1a/2e2e2e?text=Project+2" alt="Project 2" class="w-full h-auto">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold">Project Title 2</h3>
+                        <p class="text-sm text-gray-400">Category</p>
+                    </div>
+                </div>
+                <div class="project-card rounded-md overflow-hidden">
+                    <img src="https://placehold.co/400x300/1a1a1a/2e2e2e?text=Project+3" alt="Project 3" class="w-full h-auto">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold">Project Title 3</h3>
+                        <p class="text-sm text-gray-400">Category</p>
+                    </div>
+                </div>
+                <div class="project-card rounded-md overflow-hidden">
+                    <img src="https://placehold.co/400x300/1a1a1a/2e2e2e?text=Project+4" alt="Project 4" class="w-full h-auto">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold">Project Title 4</h3>
+                        <p class="text-sm text-gray-400">Category</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 md:py-32">
+        <div class="container-section">
+            <h2 class="text-xl md:text-2xl font-semibold uppercase mb-8">TESTIMONIALS</h2>
+            <div class="testimonial-card p-6 rounded-md">
+                <p class="text-lg mb-4">
+                    "Frame Craft transformed our documentary with their innovative approach."
+                </p>
+                <p class="font-semibold">- David Chin, CEO, Creative Productions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-32 bg-gray-950">
+        <div class="container-section flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="md:w-1/2">
+                <h2 class="text-xl md:text-2xl font-semibold uppercase mb-4">LET'S CREATE SOMETHING AMAZING</h2>
+            </div>
+            <div class="md:w-1/2 flex flex-col space-y-4 contact-form">
+                <input type="text" placeholder="NAME" class="input-field p-3 rounded-md w-full">
+                <input type="email" placeholder="EMAIL" class="input-field p-3 rounded-md w-full">
+                <textarea placeholder="MESSAGE" class="input-field p-3 rounded-md w-full h-24"></textarea>
+                <button class="btn-inquiry px-6 py-3 rounded-md font-semibold text-sm uppercase self-end">SEND INQUIRY</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8">
+        <div class="container-section flex flex-col sm:flex-row justify-between items-center text-sm">
+            <p>&copy; 2024 FRAME CRAFT. ALL RIGHTS RESERVED.</p>
+            <div class="flex space-x-4 mt-4 sm:mt-0">
+                <a href="#" class="hover:text-gray-400"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-gray-400"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-gray-400"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+   <script src="script.js"></script>
+</body>
+</html>
